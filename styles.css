@@ -1,0 +1,116 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #06b6d4;
+  --muted: #94a3b8;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  font-family: "Inter", sans-serif;
+  color: #fff;
+}
+.stage {
+  width: 100%;
+  max-width: 1280px;
+  margin: 32px auto;
+  aspect-ratio: 16/9;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 14, 20, 0.8),
+    rgba(6, 9, 14, 0.8)
+  );
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(2, 6, 23, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+.slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 24px;
+}
+.left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  justify-content: center;
+}
+.right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h1 {
+  font-size: clamp(28px, 4vw, 56px);
+  margin: 0;
+  line-height: 1.02;
+  font-weight: 800;
+}
+p.lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(14px, 1.6vw, 18px);
+}
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--accent);
+}
+.product-card {
+  width: 420px;
+  max-width: 44%;
+  height: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+.product-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.logo {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  width: 165px;   
+  height: 165px;  
+  border-radius: 50%;  
+  background: #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.logo img {
+  width: 85%;
+  height: auto;
+  object-fit: contain;
+}
+
+.cta {
+  margin-top: 12px;
+  padding: 12px 18px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, var(--accent), #7c3aed);
+  color: #042434;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}

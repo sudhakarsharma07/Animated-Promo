@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Outfy - Animated Promo (GSAP)</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="stage" id="stage">
+      <!-- Slide 1 (intro) -->
+      <section class="slide" id="slide1" aria-hidden="false">
+        <div class="left">
+          <div class="badge">Outfy • Social Automation</div>
+          <h1 id="title">Boost your sales with automated social posts</h1>
+          <p class="lead" id="subtitle">
+            Schedule, create and post product promos in seconds — all in one
+            place.
+          </p>
+          <div style="margin-top: 18px">
+            <button class="cta" id="cta">Start Free Trial</button>
+          </div>
+        </div>
+        <div class="right">
+          <div class="product-card" id="card1">
+            
+            <div class="logo">
+              
+              <img src="assets/logo img.png" alt="logo">
+              
+            </div> 
+         
+
+          </div>
+        </div>
+        <div class="bottom-bar">Outfy • Internship Assignment Preview</div>
+      </section>
+
+      <!-- Slide 2 (features) -->
+      <section
+        class="slide"
+        id="slide2"
+        style="opacity: 0; pointer-events: none"
+      >
+        <div
+          style="
+            width: 100%;
+            display: flex;
+            gap: 18px;
+            align-items: center;
+            justify-content: space-around;
+            padding: 40px;
+          "
+        >
+          <div style="max-width: 540px">
+            <h1 style="font-size: 34px; margin-bottom: 8px">
+              Automate. Schedule. Grow.
+            </h1>
+            <p class="lead">
+              Create campaigns, pick templates and post across platforms at the
+              perfect time.
+            </p>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 14px">
+            <div
+              class="product-card"
+              id="card2"
+              style="height: 180px; width: 320px"
+            >
+              <!-- <div class="logo">OF</div> -->
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1600&auto=format&fit=crop"
+                alt="product"
+              />
+            </div>
+
+            <div
+              class="product-card"
+              id="card3"
+              style="height: 180px; width: 320px"
+            >
+              <!-- <div class="logo">OF</div> -->
+              <img
+                src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?q=80&w=1600&auto=format&fit=crop"
+                alt="product"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3 (final CTA) -->
+      <section
+        class="slide"
+        id="slide3"
+        style="opacity: 0; pointer-events: none"
+      >
+        <div style="text-align: center; width: 100%; padding: 60px">
+          <h1 style="font-size: 44px; margin-bottom: 6px">
+            Ready to scale your shop?
+          </h1>
+          <p class="lead">
+            Join Outfy — automate your product marketing and free up time for
+            what matters.
+          </p>
+          <div style="margin-top: 18px">
+            <button class="cta" id="finalCTA">Apply Now</button>
+          </div>
+          <div style="margin-top: 22px; color: rgba(255, 255, 255, 0.42)">
+            Location: Sector-62, Noida 
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- GSAP CDN -->
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
